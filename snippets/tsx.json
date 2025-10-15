@@ -1,0 +1,19 @@
+{
+  "Functional Component (const)": {
+    "prefix": "rnfe",
+    "body": [
+      "import { View, Text } from 'react-native';",
+      "",
+      "const $1 = () => {",
+      "  return (",
+      "    <View>",
+      "     <Text>$1</Text>",
+      "    </View>",
+      "  );",
+      "};",
+      "",
+      "export default $1;"
+    ],
+    "description": "TS: React Native Functional Component"
+  }
+}
